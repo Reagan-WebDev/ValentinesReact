@@ -1,0 +1,161 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  background: linear-gradient(135deg, #6a11cb, #8e44ad);
+}
+
+/* Floating Hearts */
+.hearts {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hearts span {
+  position: absolute;
+  bottom: -50px;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
+/* HERO */
+.hero-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 50px;
+  border-radius: 25px;
+  text-align: center;
+  width: 500px;
+  color: white;
+  box-shadow: 0 0 40px rgba(0,0,0,0.2);
+}
+
+.hero-card h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 55px;
+  color: #ffb6e6;
+  letter-spacing: 2px;
+  text-shadow: 
+    0 0 10px rgba(255, 105, 180, 0.8),
+    0 0 20px rgba(255, 105, 180, 0.6);
+}
+
+
+.hero-card p {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.yes-btn {
+  background: #2ecc71;
+  color: white;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.no-btn {
+  background: #e74c3c;
+  color: white;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* POPUP PAGE */
+/* Wrapper only centers the popup */
+.popup-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Soft dark overlay so background still visible */
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* The actual popup card */
+.popup-card {
+  width: 350px;
+  height: 600px;
+
+  background-size: cover;
+  background-position: center;
+
+  border-radius: 20px;
+  padding: 30px;
+
+  box-shadow: 0 0 60px rgba(0,0,0,0.5);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.yay {
+  text-align: center;
+  color: hotpink;
+  font-size: 30px;
+}
+
+.message-box {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 20px;
+  color: white;
+  font-size: 18px;
+  text-align: center;
+}
+
+.close-btn {
+  background: hotpink;
+  border: none;
+  padding: 15px;
+  border-radius: 30px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+}
