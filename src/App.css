@@ -6,16 +6,17 @@ body {
 }
 
 /* Floating Hearts */
-.hearts {
+.decorations {
   position: fixed;
   width: 100%;
   height: 100%;
   pointer-events: none;
+  overflow: hidden;
 }
 
-.hearts span {
+.decorations span {
   position: absolute;
-  bottom: -50px;
+  bottom: -60px;
   animation: floatUp linear infinite;
 }
 
@@ -25,6 +26,15 @@ body {
     opacity: 0;
   }
 }
+
+.heart {
+  animation-name: floatUp;
+}
+
+.balloon {
+  animation-name: floatUp;
+}
+
 
 /* HERO */
 .hero-container {
